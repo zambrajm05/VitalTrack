@@ -16,6 +16,8 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.*
 import com.example.vitaltrack.view.SensorScreen
+import com.example.vitaltrack.view.PacienteScreen
+import com.example.vitaltrack.view.ReporteScreen
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -153,20 +155,12 @@ fun AppNavigation() {
 
             // Modulo de pacientes
             composable(Screen.Pacientes.route) {
-                PlaceholderScreen(
-                    title = "Gestión de pacientes",
-                    description = "Base de datos local Room",
-                    icon = Screen.Pacientes.icon
-                )
+                PacienteScreen()
             }
 
             // Modulo de reportes
             composable(Screen.Reportes.route) {
-                PlaceholderScreen(
-                    title = "Reportes en red",
-                    description = "Comunicación con API REST",
-                    icon = Screen.Reportes.icon
-                )
+                ReporteScreen()
             }
         }
     }
