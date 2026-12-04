@@ -1,0 +1,23 @@
+# Android Studio
+*.iml
+.idea/
+
+# Gradle
+.gradle/
+**/build/
+
+# Configuracion local
+local.properties
+
+# Archivos temporales
+.DS_Store
+/captures
+.externalNativeBuild/
+.cxx/
+*.log
+
+# Firmas y credenciales
+*.jks
+*.keystore
+keystore.properties
+.env
